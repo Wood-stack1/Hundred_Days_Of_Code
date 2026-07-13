@@ -1,0 +1,13 @@
+*.exe
+*.o
+*.obj
+*.out
+*.pdb
+__pycache__/
+/build/
+/verification-local.json
+/info.txt
+/output.txt
+/destination.txt
+/data.txt
+/students.txt
