@@ -1,0 +1,19 @@
+/*
+ * Day 04 | Question 8
+ * Find the total of the integers from one through n.
+ * Source: https://maitysoumik.github.io/basic-coding-with-c/ (Q8)
+ */
+#include <stdio.h>
+
+int main(void)
+{
+    int n;
+    if (scanf("%d", &n) != 1) {
+        return 1;
+    }
+    if (n < 0) {
+        return 1;
+    }
+    printf("Sum=%lld\n", (long long)n * (n + 1LL) / 2);
+    return 0;
+}
