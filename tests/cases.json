@@ -1,0 +1,3351 @@
+[
+  {
+    "id": 1,
+    "day": 1,
+    "path": "Day01/Question_1.c",
+    "title": "Add two integers and label their sum.",
+    "samples": [
+      {
+        "input": "3 4",
+        "output": "Sum = 7"
+      },
+      {
+        "input": "-1 20",
+        "output": "Sum = 19"
+      }
+    ],
+    "additional": [
+      {
+        "input": "-2 2",
+        "output": "Sum = 0"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "day": 1,
+    "path": "Day01/Question_2.c",
+    "title": "Report four integer arithmetic results. Handle a zero divisor explicitly.",
+    "samples": [
+      {
+        "input": "10 2",
+        "output": "Sum=12, Diff=8, Product=20, Quotient=5"
+      },
+      {
+        "input": "7 3",
+        "output": "Sum=10, Diff=4, Product=21, Quotient=2"
+      }
+    ],
+    "additional": [
+      {
+        "input": "7 0",
+        "output": "Sum=7, Diff=7, Product=0, Quotient=undefined"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "day": 2,
+    "path": "Day02/Question_3.c",
+    "title": "Use both side lengths to compute a rectangle's area and perimeter.",
+    "samples": [
+      {
+        "input": "5 10",
+        "output": "Area=50, Perimeter=30"
+      },
+      {
+        "input": "3 7",
+        "output": "Area=21, Perimeter=20"
+      }
+    ],
+    "additional": [
+      {
+        "input": "0 2",
+        "output": "Area=0, Perimeter=4"
+      },
+      {
+        "input": "2.5 4",
+        "output": "Area=10, Perimeter=13"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "day": 2,
+    "path": "Day02/Question_4.c",
+    "title": "Report a circle's area and circumference to two decimal places.",
+    "samples": [
+      {
+        "input": "7",
+        "output": "Area=153.94, Circumference=43.96"
+      },
+      {
+        "input": "3",
+        "output": "Area=28.27, Circumference=18.85"
+      }
+    ],
+    "additional": [
+      {
+        "input": "0",
+        "output": "Area=0.00, Circumference=0.00"
+      },
+      {
+        "input": "1",
+        "output": "Area=3.14, Circumference=6.28"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "day": 3,
+    "path": "Day03/Question_5.c",
+    "title": "Convert a Celsius reading to the Fahrenheit scale.",
+    "samples": [
+      {
+        "input": "0",
+        "output": "Fahrenheit=32"
+      },
+      {
+        "input": "100",
+        "output": "Fahrenheit=212"
+      }
+    ],
+    "additional": [
+      {
+        "input": "-40",
+        "output": "Fahrenheit=-40"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "day": 3,
+    "path": "Day03/Question_6.c",
+    "title": "Exchange two integers with a temporary variable.",
+    "samples": [
+      {
+        "input": "3 5",
+        "output": "After swap: 5 3"
+      },
+      {
+        "input": "-1 1",
+        "output": "After swap: 1 -1"
+      }
+    ],
+    "additional": [
+      {
+        "input": "4 4",
+        "output": "After swap: 4 4"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "day": 4,
+    "path": "Day04/Question_7.c",
+    "title": "Exchange two integer values using only their original storage.",
+    "samples": [
+      {
+        "input": "10 20",
+        "output": "After swap: 20 10"
+      },
+      {
+        "input": "7 14",
+        "output": "After swap: 14 7"
+      }
+    ],
+    "additional": [
+      {
+        "input": "4 4",
+        "output": "After swap: 4 4"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "day": 4,
+    "path": "Day04/Question_8.c",
+    "title": "Find the total of the integers from one through n.",
+    "samples": [
+      {
+        "input": "5",
+        "output": "Sum=15"
+      },
+      {
+        "input": "10",
+        "output": "Sum=55"
+      }
+    ],
+    "additional": [
+      {
+        "input": "0",
+        "output": "Sum=0"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "day": 5,
+    "path": "Day05/Question_9.c",
+    "title": "Calculate simple interest and annually compounded interest from the principal, percent rate and time in years.",
+    "samples": [
+      {
+        "input": "1000 5 2",
+        "output": "Simple Interest=100, Compound Interest=102.5"
+      },
+      {
+        "input": "5000 7 3",
+        "output": "Simple Interest=1050, Compound Interest=1125.76"
+      }
+    ],
+    "additional": [
+      {
+        "input": "500 5 0",
+        "output": "Simple Interest=0, Compound Interest=0"
+      },
+      {
+        "input": "100 10 2",
+        "output": "Simple Interest=20, Compound Interest=21"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "day": 5,
+    "path": "Day05/Question_10.c",
+    "title": "Split elapsed seconds into hours, remaining minutes and remaining seconds.",
+    "samples": [
+      {
+        "input": "3661",
+        "output": "1:1:1"
+      },
+      {
+        "input": "7322",
+        "output": "2:2:2"
+      }
+    ],
+    "additional": [
+      {
+        "input": "60",
+        "output": "0:1:0"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "day": 6,
+    "path": "Day06/Question_11.c",
+    "title": "Use an if/else branch to label an integer by parity.",
+    "samples": [
+      {
+        "input": "7",
+        "output": "7 is odd"
+      },
+      {
+        "input": "12",
+        "output": "12 is even"
+      }
+    ],
+    "additional": [
+      {
+        "input": "-3",
+        "output": "-3 is odd"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "day": 6,
+    "path": "Day06/Question_12.c",
+    "title": "Use nested conditions to distinguish zero, positive and negative values.",
+    "samples": [
+      {
+        "input": "-5",
+        "output": "Negative"
+      },
+      {
+        "input": "0",
+        "output": "Zero"
+      },
+      {
+        "input": "10",
+        "output": "Positive"
+      }
+    ],
+    "additional": [
+      {
+        "input": "-1",
+        "output": "Negative"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "day": 7,
+    "path": "Day07/Question_13.c",
+    "title": "Apply the Gregorian leap-year rule, including the exception for century years.",
+    "samples": [
+      {
+        "input": "2020",
+        "output": "Leap year"
+      },
+      {
+        "input": "1900",
+        "output": "Not a leap year"
+      },
+      {
+        "input": "2000",
+        "output": "Leap year"
+      }
+    ],
+    "additional": [
+      {
+        "input": "2100",
+        "output": "Not a leap year"
+      },
+      {
+        "input": "2400",
+        "output": "Leap year"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "day": 7,
+    "path": "Day07/Question_14.c",
+    "title": "Classify an English letter by testing it against the five vowels.",
+    "samples": [
+      {
+        "input": "a",
+        "output": "Vowel"
+      },
+      {
+        "input": "b",
+        "output": "Consonant"
+      }
+    ],
+    "additional": [
+      {
+        "input": "U",
+        "output": "Vowel"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "day": 8,
+    "path": "Day08/Question_15.c",
+    "title": "Identify an input character as an uppercase letter, lowercase letter, digit or special character.",
+    "samples": [
+      {
+        "input": "A",
+        "output": "Uppercase alphabet"
+      },
+      {
+        "input": "a",
+        "output": "Lowercase alphabet"
+      },
+      {
+        "input": "3",
+        "output": "Digit"
+      },
+      {
+        "input": "#",
+        "output": "Special character"
+      }
+    ],
+    "additional": [
+      {
+        "input": " ",
+        "output": "Special character"
+      },
+      {
+        "input": "9",
+        "output": "Digit"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "day": 8,
+    "path": "Day08/Question_16.c",
+    "title": "Compare three integers with if/else and print their maximum.",
+    "samples": [
+      {
+        "input": "3 7 5",
+        "output": "Largest is 7"
+      },
+      {
+        "input": "-1 -5 0",
+        "output": "Largest is 0"
+      }
+    ],
+    "additional": [
+      {
+        "input": "-4 -4 -9",
+        "output": "Largest is -4"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "day": 9,
+    "path": "Day09/Question_17.c",
+    "title": "Classify the solutions of a quadratic from its discriminant and print any real roots.",
+    "samples": [
+      {
+        "input": "1 -3 2",
+        "output": "Roots are real and different: 2, 1"
+      },
+      {
+        "input": "1 -2 1",
+        "output": "Roots are real and same: 1"
+      },
+      {
+        "input": "1 2 5",
+        "output": "Roots are complex"
+      }
+    ],
+    "additional": [
+      {
+        "input": "0 2 3",
+        "output": "Not quadratic"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "day": 9,
+    "path": "Day09/Question_18.c",
+    "title": "Grade a percentage from 0 through 100. The lower cutoffs for A, B, C and D are 90, 80, 70 and 60. Lower scores receive F.",
+    "samples": [
+      {
+        "input": "95",
+        "output": "Grade A"
+      },
+      {
+        "input": "82",
+        "output": "Grade B"
+      },
+      {
+        "input": "68",
+        "output": "Grade D"
+      },
+      {
+        "input": "50",
+        "output": "Grade F"
+      }
+    ],
+    "additional": [
+      {
+        "input": "90",
+        "output": "Grade A"
+      },
+      {
+        "input": "59.9",
+        "output": "Grade F"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "day": 10,
+    "path": "Day10/Question_19.c",
+    "title": "Check three side lengths and classify a valid triangle by the number of equal sides.",
+    "samples": [
+      {
+        "input": "3 3 3",
+        "output": "Equilateral"
+      },
+      {
+        "input": "3 3 4",
+        "output": "Isosceles"
+      },
+      {
+        "input": "2 3 4",
+        "output": "Scalene"
+      }
+    ],
+    "additional": [
+      {
+        "input": "1 2 3",
+        "output": "Invalid triangle"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "day": 10,
+    "path": "Day10/Question_20.c",
+    "title": "Use a switch to translate weekday numbers 1 through 7, starting with Monday.",
+    "samples": [
+      {
+        "input": "1",
+        "output": "Monday"
+      },
+      {
+        "input": "5",
+        "output": "Friday"
+      }
+    ],
+    "additional": [
+      {
+        "input": "7",
+        "output": "Sunday"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "day": 11,
+    "path": "Day11/Question_21.c",
+    "title": "Use a switch to print a month's name and its length in a common year.",
+    "samples": [
+      {
+        "input": "2",
+        "output": "February, 28 days"
+      },
+      {
+        "input": "12",
+        "output": "December, 31 days"
+      }
+    ],
+    "additional": [
+      {
+        "input": "4",
+        "output": "April, 30 days"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "day": 11,
+    "path": "Day11/Question_22.c",
+    "title": "Express profit or loss as a percentage of the original purchase price.",
+    "samples": [
+      {
+        "input": "1000 1200",
+        "output": "Profit 20%"
+      },
+      {
+        "input": "1000 800",
+        "output": "Loss 20%"
+      },
+      {
+        "input": "1000 1000",
+        "output": "No Profit No Loss"
+      }
+    ],
+    "additional": [
+      {
+        "input": "80 70",
+        "output": "Loss 12.5%"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "day": 12,
+    "path": "Day12/Question_23.c",
+    "title": "Accumulate the library fine in rupees at 2 per day for days 1-5, 4 for 6-10, and 6 for 11-30. Cancel membership beyond 30 days.",
+    "samples": [
+      {
+        "input": "4",
+        "output": "Fine ₹8"
+      },
+      {
+        "input": "8",
+        "output": "Fine ₹22"
+      },
+      {
+        "input": "15",
+        "output": "Fine ₹60"
+      },
+      {
+        "input": "31",
+        "output": "Membership Cancelled"
+      }
+    ],
+    "additional": [
+      {
+        "input": "30",
+        "output": "Fine ₹150"
+      },
+      {
+        "input": "5",
+        "output": "Fine ₹10"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "day": 12,
+    "path": "Day12/Question_24.c",
+    "title": "Bill successive blocks of 100 electricity units at 5, 7 and 10 rupees per unit. Charge 12 per unit above 300.",
+    "samples": [
+      {
+        "input": "50",
+        "output": "Bill: ₹250"
+      },
+      {
+        "input": "150",
+        "output": "Bill: ₹850"
+      },
+      {
+        "input": "250",
+        "output": "Bill: ₹1700"
+      }
+    ],
+    "additional": [
+      {
+        "input": "301",
+        "output": "Bill: ₹2212"
+      },
+      {
+        "input": "300",
+        "output": "Bill: ₹2200"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "day": 13,
+    "path": "Day13/Question_25.c",
+    "title": "Select one of five arithmetic operations with a switch. Read two integer operands followed by the operator.",
+    "samples": [
+      {
+        "input": "4 2 +",
+        "output": "6"
+      },
+      {
+        "input": "10 3 %",
+        "output": "1"
+      },
+      {
+        "input": "15 5 /",
+        "output": "3"
+      }
+    ],
+    "additional": [
+      {
+        "input": "2 0 /",
+        "output": "undefined"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "day": 13,
+    "path": "Day13/Question_26.c",
+    "title": "List the counting numbers in ascending order through the supplied upper bound.",
+    "samples": [
+      {
+        "input": "5",
+        "output": "1 2 3 4 5"
+      },
+      {
+        "input": "3",
+        "output": "1 2 3"
+      }
+    ],
+    "additional": [
+      {
+        "input": "0",
+        "output": ""
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "day": 14,
+    "path": "Day14/Question_27.c",
+    "title": "Compute the sum of the first n positive odd integers.",
+    "samples": [
+      {
+        "input": "3",
+        "output": "9"
+      },
+      {
+        "input": "5",
+        "output": "25"
+      }
+    ],
+    "additional": [
+      {
+        "input": "0",
+        "output": "0"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "day": 14,
+    "path": "Day14/Question_28.c",
+    "title": "Multiply the positive even integers through n and display their factors beside the result.",
+    "samples": [
+      {
+        "input": "4",
+        "output": "8 (2 * 4)"
+      },
+      {
+        "input": "6",
+        "output": "48 (2 * 4 * 6)"
+      }
+    ],
+    "additional": [
+      {
+        "input": "1",
+        "output": "1"
+      },
+      {
+        "input": "100",
+        "output": "Overflow"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "day": 15,
+    "path": "Day15/Question_29.c",
+    "title": "Multiply successive integers to obtain a nonnegative integer's factorial.",
+    "samples": [
+      {
+        "input": "5",
+        "output": "120"
+      },
+      {
+        "input": "3",
+        "output": "6"
+      }
+    ],
+    "additional": [
+      {
+        "input": "0",
+        "output": "1"
+      },
+      {
+        "input": "21",
+        "output": "Overflow"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "day": 15,
+    "path": "Day15/Question_30.c",
+    "title": "Reverse the decimal digits, discard leading zeroes in the result, and preserve the sign.",
+    "samples": [
+      {
+        "input": "1234",
+        "output": "4321"
+      },
+      {
+        "input": "100",
+        "output": "1"
+      }
+    ],
+    "additional": [
+      {
+        "input": "-120",
+        "output": "-21"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "day": 16,
+    "path": "Day16/Question_31.c",
+    "title": "Write an integer in base two using repeated division.",
+    "samples": [
+      {
+        "input": "10",
+        "output": "1010"
+      },
+      {
+        "input": "7",
+        "output": "111"
+      }
+    ],
+    "additional": [
+      {
+        "input": "0",
+        "output": "0"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "day": 16,
+    "path": "Day16/Question_32.c",
+    "title": "Decide whether a nonnegative integer has the same digits when read backwards.",
+    "samples": [
+      {
+        "input": "121",
+        "output": "Palindrome"
+      },
+      {
+        "input": "123",
+        "output": "Not palindrome"
+      }
+    ],
+    "additional": [
+      {
+        "input": "0",
+        "output": "Palindrome"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "day": 17,
+    "path": "Day17/Question_33.c",
+    "title": "Test whether an integer equals the sum of its digits raised to its digit count.",
+    "samples": [
+      {
+        "input": "153",
+        "output": "Armstrong"
+      },
+      {
+        "input": "123",
+        "output": "Not Armstrong"
+      }
+    ],
+    "additional": [
+      {
+        "input": "9474",
+        "output": "Armstrong"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "day": 17,
+    "path": "Day17/Question_34.c",
+    "title": "Check whether an integer has exactly two positive divisors.",
+    "samples": [
+      {
+        "input": "7",
+        "output": "Prime"
+      },
+      {
+        "input": "10",
+        "output": "Not prime"
+      }
+    ],
+    "additional": [
+      {
+        "input": "1",
+        "output": "Not prime"
+      },
+      {
+        "input": "49",
+        "output": "Not prime"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "day": 18,
+    "path": "Day18/Question_35.c",
+    "title": "Enumerate a positive integer's divisors in ascending order.",
+    "samples": [
+      {
+        "input": "6",
+        "output": "1 2 3 6"
+      },
+      {
+        "input": "10",
+        "output": "1 2 5 10"
+      }
+    ],
+    "additional": [
+      {
+        "input": "1",
+        "output": "1"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "day": 18,
+    "path": "Day18/Question_36.c",
+    "title": "Use Euclid's algorithm to find the greatest common divisor of two integers.",
+    "samples": [
+      {
+        "input": "12 18",
+        "output": "6"
+      },
+      {
+        "input": "7 9",
+        "output": "1"
+      }
+    ],
+    "additional": [
+      {
+        "input": "0 -8",
+        "output": "8"
+      },
+      {
+        "input": "0 0",
+        "output": "0"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "day": 19,
+    "path": "Day19/Question_37.c",
+    "title": "Compute the least common multiple using the greatest common divisor.",
+    "samples": [
+      {
+        "input": "4 5",
+        "output": "20"
+      },
+      {
+        "input": "7 3",
+        "output": "21"
+      }
+    ],
+    "additional": [
+      {
+        "input": "0 0",
+        "output": "0"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "day": 19,
+    "path": "Day19/Question_38.c",
+    "title": "Add the decimal digits of the input's magnitude.",
+    "samples": [
+      {
+        "input": "123",
+        "output": "6"
+      },
+      {
+        "input": "999",
+        "output": "27"
+      }
+    ],
+    "additional": [
+      {
+        "input": "-109",
+        "output": "10"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "day": 20,
+    "path": "Day20/Question_39.c",
+    "title": "Multiply only the odd decimal digits. List them in their original order, and use one for an empty product.",
+    "samples": [
+      {
+        "input": "12345",
+        "output": "15 (1*3*5)"
+      },
+      {
+        "input": "2468",
+        "output": "1 (no odd digits, assume 1)"
+      }
+    ],
+    "additional": [
+      {
+        "input": "-303",
+        "output": "9 (3*3)"
+      },
+      {
+        "input": "-97531",
+        "output": "945 (9*7*5*3*1)"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "day": 20,
+    "path": "Day20/Question_40.c",
+    "title": "Flip every bit of a binary digit string, retaining its original width.",
+    "samples": [
+      {
+        "input": "1010",
+        "output": "0101"
+      },
+      {
+        "input": "1111",
+        "output": "0000"
+      }
+    ],
+    "additional": [
+      {
+        "input": "001",
+        "output": "110"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "day": 21,
+    "path": "Day21/Question_41.c",
+    "title": "Exchange the most and least significant decimal digits of an integer.",
+    "samples": [
+      {
+        "input": "1234",
+        "output": "4231"
+      },
+      {
+        "input": "1001",
+        "output": "1001"
+      }
+    ],
+    "additional": [
+      {
+        "input": "120",
+        "output": "21"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "day": 21,
+    "path": "Day21/Question_42.c",
+    "title": "Check whether the positive proper divisors of n sum to n.",
+    "samples": [
+      {
+        "input": "6",
+        "output": "Perfect number"
+      },
+      {
+        "input": "10",
+        "output": "Not perfect number"
+      }
+    ],
+    "additional": [
+      {
+        "input": "1",
+        "output": "Not perfect number"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "day": 22,
+    "path": "Day22/Question_43.c",
+    "title": "Compare an integer with the sum of its decimal digits' factorials.",
+    "samples": [
+      {
+        "input": "145",
+        "output": "Strong number"
+      },
+      {
+        "input": "123",
+        "output": "Not strong number"
+      }
+    ],
+    "additional": [
+      {
+        "input": "0",
+        "output": "Not strong number"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "day": 22,
+    "path": "Day22/Question_44.c",
+    "title": "Add n terms beginning with 1, followed by 3/4, 5/6, 7/8 and the remaining odd-over-even fractions.",
+    "samples": [
+      {
+        "input": "3",
+        "output": "Approximate sum: 3.3"
+      },
+      {
+        "input": "5",
+        "output": "Approximate sum: 4.4"
+      }
+    ],
+    "additional": [
+      {
+        "input": "1",
+        "output": "Approximate sum: 1.0"
+      },
+      {
+        "input": "2",
+        "output": "Approximate sum: 1.8"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "day": 23,
+    "path": "Day23/Question_45.c",
+    "title": "Sum n fractions whose numerators increase by two from 2 and denominators increase by four from 3.",
+    "samples": [
+      {
+        "input": "3",
+        "output": "Approximate sum: 1.56"
+      },
+      {
+        "input": "5",
+        "output": "Approximate sum: 2.22"
+      }
+    ],
+    "additional": [
+      {
+        "input": "1",
+        "output": "Approximate sum: 0.67"
+      },
+      {
+        "input": "2",
+        "output": "Approximate sum: 1.24"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "day": 23,
+    "path": "Day23/Question_46.c",
+    "title": "Draw a five-by-five square of asterisks.",
+    "samples": [
+      {
+        "input": "",
+        "output": "*****\n*****\n*****\n*****\n*****"
+      }
+    ],
+    "additional": [
+      {
+        "input": "ignored\n",
+        "output": "*****\n*****\n*****\n*****\n*****"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "day": 24,
+    "path": "Day24/Question_47.c",
+    "title": "Draw five left-aligned rows, increasing the number of stars by one each time.",
+    "samples": [
+      {
+        "input": "",
+        "output": "*\n**\n***\n****\n*****"
+      }
+    ],
+    "additional": [
+      {
+        "input": "ignored\n",
+        "output": "*\n**\n***\n****\n*****"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "day": 24,
+    "path": "Day24/Question_48.c",
+    "title": "Print five ascending prefixes of the digits 1 through 5.",
+    "samples": [
+      {
+        "input": "",
+        "output": "1\n12\n123\n1234\n12345"
+      }
+    ],
+    "additional": [
+      {
+        "input": "ignored\n",
+        "output": "1\n12\n123\n1234\n12345"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "day": 25,
+    "path": "Day25/Question_49.c",
+    "title": "Print rows ending in 5, starting one digit earlier on each of five rows.",
+    "samples": [
+      {
+        "input": "",
+        "output": "5\n45\n345\n2345\n12345"
+      }
+    ],
+    "additional": [
+      {
+        "input": "ignored\n",
+        "output": "5\n45\n345\n2345\n12345"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "day": 25,
+    "path": "Day25/Question_50.c",
+    "title": "Draw five rows of stars aligned at the right edge, decreasing from five stars to one.",
+    "samples": [
+      {
+        "input": "",
+        "output": "*****\n ****\n  ***\n   **\n    *"
+      },
+      {
+        "input": "",
+        "output": "Note: Spaces indicate indentation."
+      }
+    ],
+    "additional": [
+      {
+        "input": "ignored\n",
+        "output": "*****\n ****\n  ***\n   **\n    *"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "day": 26,
+    "path": "Day26/Question_51.c",
+    "title": "Right-align the growing digit sequences 5, 45, 345, 2345 and 12345.",
+    "samples": [
+      {
+        "input": "",
+        "output": "    5\n   45\n  345\n 2345\n12345"
+      }
+    ],
+    "additional": [
+      {
+        "input": "ignored\n",
+        "output": "    5\n   45\n  345\n 2345\n12345"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "day": 26,
+    "path": "Day26/Question_52.c",
+    "title": "Print vertical groups of 1, 3, 5, 3 and 1 stars with one blank line separating successive groups.",
+    "samples": [
+      {
+        "input": "",
+        "output": "Pattern with stars spaced irregularly as shown."
+      }
+    ],
+    "additional": [
+      {
+        "input": "ignored",
+        "output": "*\n\n*\n*\n*\n\n*\n*\n*\n*\n*\n\n*\n*\n*\n\n*"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "day": 27,
+    "path": "Day27/Question_53.c",
+    "title": "Print odd-width star rows growing to nine and then shrinking to one, flush left.",
+    "samples": [
+      {
+        "input": "",
+        "output": "*\n***\n*****\n*******\n*********\n*******\n*****\n***\n*"
+      }
+    ],
+    "additional": [
+      {
+        "input": "ignored",
+        "output": "*\n***\n*****\n*******\n*********\n*******\n*****\n***\n*"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "day": 27,
+    "path": "Day27/Question_54.c",
+    "title": "Center a solid diamond of stars in seven columns.",
+    "samples": [
+      {
+        "input": "",
+        "output": "Pattern with layers of stars as shown."
+      }
+    ],
+    "additional": [
+      {
+        "input": "ignored",
+        "output": "   *\n  ***\n *****\n*******\n *****\n  ***\n   *"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "day": 28,
+    "path": "Day28/Question_55.c",
+    "title": "List all primes no greater than the input limit.",
+    "samples": [
+      {
+        "input": "10",
+        "output": "2 3 5 7"
+      },
+      {
+        "input": "20",
+        "output": "2 3 5 7 11 13 17 19"
+      }
+    ],
+    "additional": [
+      {
+        "input": "1",
+        "output": ""
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "day": 28,
+    "path": "Day28/Question_56.c",
+    "title": "Read n integers into an array and print its elements in input order.",
+    "samples": [
+      {
+        "input": "3\n10 20 30",
+        "output": "10 20 30"
+      },
+      {
+        "input": "5\n1 2 3 4 5",
+        "output": "1 2 3 4 5"
+      }
+    ],
+    "additional": [
+      {
+        "input": "0",
+        "output": ""
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "day": 29,
+    "path": "Day29/Question_57.c",
+    "title": "Accumulate all values of an integer array.",
+    "samples": [
+      {
+        "input": "4\n2 4 6 8",
+        "output": "20"
+      },
+      {
+        "input": "3\n1 1 1",
+        "output": "3"
+      }
+    ],
+    "additional": [
+      {
+        "input": "3 -1 0 1",
+        "output": "0"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "day": 29,
+    "path": "Day29/Question_58.c",
+    "title": "Report the largest and smallest of the supplied array elements.",
+    "samples": [
+      {
+        "input": "5\n2 9 1 4 7",
+        "output": "Max=9, Min=1"
+      },
+      {
+        "input": "3\n10 10 10",
+        "output": "Max=10, Min=10"
+      }
+    ],
+    "additional": [
+      {
+        "input": "1 -4",
+        "output": "Max=-4, Min=-4"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "day": 30,
+    "path": "Day30/Question_59.c",
+    "title": "Count array entries of each parity.",
+    "samples": [
+      {
+        "input": "6\n1 2 3 4 5 6",
+        "output": "Even=3, Odd=3"
+      },
+      {
+        "input": "4\n2 4 6 8",
+        "output": "Even=4, Odd=0"
+      }
+    ],
+    "additional": [
+      {
+        "input": "3 -2 -3 0",
+        "output": "Even=2, Odd=1"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "day": 30,
+    "path": "Day30/Question_60.c",
+    "title": "Count positive entries, negative entries and zeroes separately.",
+    "samples": [
+      {
+        "input": "5\n-1 0 1 2 -2",
+        "output": "Positive=2, Negative=2, Zero=1"
+      }
+    ],
+    "additional": [
+      {
+        "input": "0",
+        "output": "Positive=0, Negative=0, Zero=0"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "day": 31,
+    "path": "Day31/Question_61.c",
+    "title": "Scan the array for the first matching element and print its zero-based index, or -1.",
+    "samples": [
+      {
+        "input": "5\n1 2 3 4 5\n3",
+        "output": "Found at index 2"
+      },
+      {
+        "input": "4\n10 20 30 40\n25",
+        "output": "-1"
+      }
+    ],
+    "additional": [
+      {
+        "input": "2 3 3 3",
+        "output": "Found at index 0"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "day": 31,
+    "path": "Day31/Question_62.c",
+    "title": "Reverse array elements in place by exchanging opposite ends.",
+    "samples": [
+      {
+        "input": "4\n1 2 3 4",
+        "output": "4 3 2 1"
+      }
+    ],
+    "additional": [
+      {
+        "input": "3 9 4 7",
+        "output": "7 4 9"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "day": 32,
+    "path": "Day32/Question_63.c",
+    "title": "Join two integer arrays, keeping their original ordering.",
+    "samples": [
+      {
+        "input": "3\n1 2 3\n2\n4 5",
+        "output": "1 2 3 4 5"
+      }
+    ],
+    "additional": [
+      {
+        "input": "0 2 -1 3",
+        "output": "-1 3"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "day": 32,
+    "path": "Day32/Question_64.c",
+    "title": "Find the most frequent decimal digit and choose the smallest digit in a tie.",
+    "samples": [
+      {
+        "input": "112233",
+        "output": "1"
+      },
+      {
+        "input": "887799",
+        "output": "7"
+      }
+    ],
+    "additional": [
+      {
+        "input": "-100",
+        "output": "0"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "day": 33,
+    "path": "Day33/Question_65.c",
+    "title": "Find a target in a sorted array with a binary search and report its index or -1.",
+    "samples": [
+      {
+        "input": "5\n1 3 5 7 9\n7",
+        "output": "Found at index 3"
+      },
+      {
+        "input": "5\n1 3 5 7 9\n6",
+        "output": "-1"
+      }
+    ],
+    "additional": [
+      {
+        "input": "0 3",
+        "output": "-1"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "day": 33,
+    "path": "Day33/Question_66.c",
+    "title": "Insert a new integer while keeping the existing array sorted.",
+    "samples": [
+      {
+        "input": "5\n1 2 4 5 6\n3",
+        "output": "1 2 3 4 5 6"
+      }
+    ],
+    "additional": [
+      {
+        "input": "0 -3",
+        "output": "-3"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "day": 34,
+    "path": "Day34/Question_67.c",
+    "title": "Insert a value at the supplied zero-based index and shift later elements to the right.",
+    "samples": [
+      {
+        "input": "4\n10 20 30 40\n2 15",
+        "output": "10 20 15 30 40"
+      }
+    ],
+    "additional": [
+      {
+        "input": "1 6 1 8",
+        "output": "6 8"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "day": 34,
+    "path": "Day34/Question_68.c",
+    "title": "Remove the element at a zero-based index and close its gap.",
+    "samples": [
+      {
+        "input": "5\n1 2 3 4 5\n2",
+        "output": "1 2 4 5"
+      }
+    ],
+    "additional": [
+      {
+        "input": "1 4 0",
+        "output": ""
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "day": 35,
+    "path": "Day35/Question_69.c",
+    "title": "Report the second-largest distinct value in an array.",
+    "samples": [
+      {
+        "input": "5\n10 20 30 40 50",
+        "output": "40"
+      }
+    ],
+    "additional": [
+      {
+        "input": "4 -1 -1 -3 -5",
+        "output": "-3"
+      },
+      {
+        "input": "3 3 3 3",
+        "output": "No second largest"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "day": 35,
+    "path": "Day35/Question_70.c",
+    "title": "Rotate the printed array k positions to the right, wrapping around at either end.",
+    "samples": [
+      {
+        "input": "5\n1 2 3 4 5\n2",
+        "output": "4 5 1 2 3"
+      }
+    ],
+    "additional": [
+      {
+        "input": "3 1 2 3 4",
+        "output": "3 1 2"
+      },
+      {
+        "input": "0 7",
+        "output": ""
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "day": 36,
+    "path": "Day36/Question_71.c",
+    "title": "Read a rectangular integer matrix and print it row by row.",
+    "samples": [
+      {
+        "input": "2 2\n1 2\n3 4",
+        "output": "1 2\n3 4"
+      }
+    ],
+    "additional": [
+      {
+        "input": "1 1 -5",
+        "output": "-5"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "day": 36,
+    "path": "Day36/Question_72.c",
+    "title": "Calculate the total of all matrix entries.",
+    "samples": [
+      {
+        "input": "2 3\n1 2 3\n4 5 6",
+        "output": "21"
+      }
+    ],
+    "additional": [
+      {
+        "input": "2 1 -3 3",
+        "output": "0"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "day": 37,
+    "path": "Day37/Question_73.c",
+    "title": "Store each matrix row's sum in an array, then print those sums in row order.",
+    "samples": [
+      {
+        "input": "2 3\n1 2 3\n4 5 6",
+        "output": "6 15"
+      }
+    ],
+    "additional": [
+      {
+        "input": "2 1 -1 0",
+        "output": "-1 0"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "day": 37,
+    "path": "Day37/Question_74.c",
+    "title": "Interchange the row and column axes to print the transpose.",
+    "samples": [
+      {
+        "input": "2 3\n1 2 3\n4 5 6",
+        "output": "1 4\n2 5\n3 6"
+      }
+    ],
+    "additional": [
+      {
+        "input": "2 1 3 4",
+        "output": "3 4"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "day": 38,
+    "path": "Day38/Question_75.c",
+    "title": "Add corresponding entries of two matrices with matching dimensions.",
+    "samples": [
+      {
+        "input": "2 2\n1 2\n3 4\n2 2\n5 6\n7 8",
+        "output": "6 8\n10 12"
+      }
+    ],
+    "additional": [
+      {
+        "input": "1 1 -7 1 1 2",
+        "output": "-5"
+      },
+      {
+        "input": "1 2 1 2 1 1 3",
+        "output": "",
+        "exit": 1
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "day": 38,
+    "path": "Day38/Question_76.c",
+    "title": "Determine whether a matrix equals its transpose.",
+    "samples": [
+      {
+        "input": "2 2\n1 2\n2 1",
+        "output": "True"
+      },
+      {
+        "input": "2 2\n1 0\n2 1",
+        "output": "False"
+      }
+    ],
+    "additional": [
+      {
+        "input": "1 2 2 2",
+        "output": "False"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "day": 39,
+    "path": "Day39/Question_77.c",
+    "title": "Check the main diagonal for repeated values.",
+    "samples": [
+      {
+        "input": "3 3\n1 2 3\n4 5 6\n7 8 1",
+        "output": "False"
+      },
+      {
+        "input": "3 3\n1 2 3\n4 5 6\n7 8 9",
+        "output": "True"
+      }
+    ],
+    "additional": [
+      {
+        "input": "1 1 4",
+        "output": "True"
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "day": 39,
+    "path": "Day39/Question_78.c",
+    "title": "Accumulate the entries on a square matrix's main diagonal.",
+    "samples": [
+      {
+        "input": "3 3\n1 2 3\n4 5 6\n7 8 9",
+        "output": "15"
+      }
+    ],
+    "additional": [
+      {
+        "input": "1 1 -4",
+        "output": "-4"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "day": 40,
+    "path": "Day40/Question_79.c",
+    "title": "Traverse successive anti-diagonals, alternating direction and starting in the top-left corner.",
+    "samples": [
+      {
+        "input": "3 3\n1 2 3\n4 5 6\n7 8 9",
+        "output": "1 2 4 7 5 3 6 8 9"
+      }
+    ],
+    "additional": [
+      {
+        "input": "2 3 1 2 3 4 5 6",
+        "output": "1 2 4 5 3 6"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "day": 40,
+    "path": "Day40/Question_80.c",
+    "title": "Multiply compatible matrices using one row-by-column dot product per output entry.",
+    "samples": [
+      {
+        "input": "2 3\n1 2 3\n4 5 6\n3 2\n7 8\n9 10\n11 12",
+        "output": "58 64\n139 154"
+      }
+    ],
+    "additional": [
+      {
+        "input": "1 2 2 -3 2 1 4 2",
+        "output": "2"
+      },
+      {
+        "input": "1 1 2 2 1 3 4",
+        "output": "",
+        "exit": 1
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "day": 41,
+    "path": "Day41/Question_81.c",
+    "title": "Count the characters on one input line manually, including any spaces.",
+    "samples": [
+      {
+        "input": "Hello",
+        "output": "5"
+      },
+      {
+        "input": " ",
+        "output": "1"
+      }
+    ],
+    "additional": [
+      {
+        "input": "\n",
+        "output": "0"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "day": 41,
+    "path": "Day41/Question_82.c",
+    "title": "Write each character of the input line on a separate line.",
+    "samples": [
+      {
+        "input": "Hi",
+        "output": "H\ni"
+      }
+    ],
+    "additional": [
+      {
+        "input": "a b",
+        "output": "a\n \nb"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "day": 42,
+    "path": "Day42/Question_83.c",
+    "title": "Count English vowels and consonants, ignoring nonletters.",
+    "samples": [
+      {
+        "input": "hello",
+        "output": "Vowels=2, Consonants=3"
+      }
+    ],
+    "additional": [
+      {
+        "input": "A!b9",
+        "output": "Vowels=1, Consonants=1"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "day": 42,
+    "path": "Day42/Question_84.c",
+    "title": "Convert lowercase ASCII letters to uppercase by character arithmetic.",
+    "samples": [
+      {
+        "input": "hello",
+        "output": "HELLO"
+      }
+    ],
+    "additional": [
+      {
+        "input": "aZ1",
+        "output": "AZ1"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "day": 43,
+    "path": "Day43/Question_85.c",
+    "title": "Print an input line with its character order reversed.",
+    "samples": [
+      {
+        "input": "abcd",
+        "output": "dcba"
+      }
+    ],
+    "additional": [
+      {
+        "input": " a",
+        "output": "a "
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "day": 43,
+    "path": "Day43/Question_86.c",
+    "title": "Compare characters from opposite ends to test whether a line is a palindrome.",
+    "samples": [
+      {
+        "input": "madam",
+        "output": "Palindrome"
+      },
+      {
+        "input": "hello",
+        "output": "Not palindrome"
+      }
+    ],
+    "additional": [
+      {
+        "input": "\n",
+        "output": "Palindrome"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "day": 44,
+    "path": "Day44/Question_87.c",
+    "title": "Count literal spaces, decimal digits, and other nonalphanumeric characters on an input line.",
+    "samples": [
+      {
+        "input": "a b1&2",
+        "output": "Spaces=1, Digits=2, Special=1"
+      }
+    ],
+    "additional": [
+      {
+        "input": "#0 A",
+        "output": "Spaces=1, Digits=1, Special=1"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "day": 44,
+    "path": "Day44/Question_88.c",
+    "title": "Replace each literal space in the line with a hyphen.",
+    "samples": [
+      {
+        "input": "hello world",
+        "output": "hello-world"
+      }
+    ],
+    "additional": [
+      {
+        "input": " a ",
+        "output": "-a-"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "day": 45,
+    "path": "Day45/Question_89.c",
+    "title": "Count occurrences of the character supplied on the line after the text.",
+    "samples": [
+      {
+        "input": "programming\ng",
+        "output": "2"
+      }
+    ],
+    "additional": [
+      {
+        "input": "a b c\n ",
+        "output": "2"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "day": 45,
+    "path": "Day45/Question_90.c",
+    "title": "Invert the case of each English letter and preserve other characters.",
+    "samples": [
+      {
+        "input": "Hello",
+        "output": "hELLO"
+      }
+    ],
+    "additional": [
+      {
+        "input": "a1Z!",
+        "output": "A1z!"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "day": 46,
+    "path": "Day46/Question_91.c",
+    "title": "Remove both uppercase and lowercase English vowels from the line.",
+    "samples": [
+      {
+        "input": "education",
+        "output": "dctn"
+      }
+    ],
+    "additional": [
+      {
+        "input": "AEi",
+        "output": ""
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "day": 46,
+    "path": "Day46/Question_92.c",
+    "title": "Find the earliest lowercase letter in input order that occurs at least twice. Print -1 when none repeats.",
+    "samples": [
+      {
+        "input": "stress",
+        "output": "s"
+      }
+    ],
+    "additional": [
+      {
+        "input": "abcbca",
+        "output": "a"
+      },
+      {
+        "input": "abc",
+        "output": "-1"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "day": 47,
+    "path": "Day47/Question_93.c",
+    "title": "Compare two lines as multisets of characters to decide whether they are anagrams.",
+    "samples": [
+      {
+        "input": "listen\nsilent",
+        "output": "Anagrams"
+      },
+      {
+        "input": "hello\nworld",
+        "output": "Not anagrams"
+      }
+    ],
+    "additional": [
+      {
+        "input": "ab\naab",
+        "output": "Not anagrams"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "day": 47,
+    "path": "Day47/Question_94.c",
+    "title": "Find the longest whitespace-delimited word, keeping the first in a tie.",
+    "samples": [
+      {
+        "input": "I love programming",
+        "output": "programming"
+      }
+    ],
+    "additional": [
+      {
+        "input": "  aa bb ",
+        "output": "aa"
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "day": 48,
+    "path": "Day48/Question_95.c",
+    "title": "Determine whether rotating one string can produce the second.",
+    "samples": [
+      {
+        "input": "abcde\ndeabc",
+        "output": "Rotation"
+      },
+      {
+        "input": "abc\nacb",
+        "output": "Not rotation"
+      }
+    ],
+    "additional": [
+      {
+        "input": "a\naa",
+        "output": "Not rotation"
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "day": 48,
+    "path": "Day48/Question_96.c",
+    "title": "Reverse each whitespace-delimited word while retaining word order and separators.",
+    "samples": [
+      {
+        "input": "I love coding",
+        "output": "I evol gnidoc"
+      }
+    ],
+    "additional": [
+      {
+        "input": "  abc  x",
+        "output": "  cba  x"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "day": 49,
+    "path": "Day49/Question_97.c",
+    "title": "Print the uppercase initial of each name component followed by a period.",
+    "samples": [
+      {
+        "input": "John Doe",
+        "output": "J.D."
+      }
+    ],
+    "additional": [
+      {
+        "input": "  ada   lovelace",
+        "output": "A.L."
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "day": 49,
+    "path": "Day49/Question_98.c",
+    "title": "Abbreviate all given names to initials and retain the complete surname.",
+    "samples": [
+      {
+        "input": "John David Doe",
+        "output": "J.D. Doe"
+      }
+    ],
+    "additional": [
+      {
+        "input": "Singh",
+        "output": "Singh"
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "day": 50,
+    "path": "Day50/Question_99.c",
+    "title": "Read a slash-separated numeric date and display the month as a three-letter abbreviation.",
+    "samples": [
+      {
+        "input": "15/04/2025",
+        "output": "15-Apr-2025"
+      }
+    ],
+    "additional": [
+      {
+        "input": "29/02/2000",
+        "output": "29-Feb-2000"
+      },
+      {
+        "input": "29/02/1900",
+        "output": "",
+        "exit": 1
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "day": 50,
+    "path": "Day50/Question_100.c",
+    "title": "Enumerate every nonempty substring by increasing start index and then length, separated by commas.",
+    "samples": [
+      {
+        "input": "abc",
+        "output": "a,ab,abc,b,bc,c"
+      }
+    ],
+    "additional": [
+      {
+        "input": "aa",
+        "output": "a,aa,a"
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "day": 51,
+    "path": "Day51/Question_101.c",
+    "title": "Use logarithmic searches to locate the first and last zero-based index of a target in a sorted array. Use -1,-1 when absent.",
+    "samples": [
+      {
+        "input": "nums = [5,7,7,8,8,10], target = 8",
+        "output": "3,4"
+      },
+      {
+        "input": " nums = [5,7,7,8,8,10], target = 6",
+        "output": "-1,-1"
+      },
+      {
+        "input": " nums = [5,7,7,8,8,10], target = 10",
+        "output": "5,5"
+      }
+    ],
+    "additional": [
+      {
+        "input": "[4,4,4], target = 4",
+        "output": "0,2"
+      },
+      {
+        "input": "nums = [], target = 0",
+        "output": "-1,-1"
+      },
+      {
+        "input": "nums = [999999999999999999999], target = 1",
+        "output": "",
+        "exit": 1
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "day": 52,
+    "path": "Day52/Question_102.c",
+    "title": "In a sorted array, find the first index whose value is at least x. Use binary search and return -1 if every element is smaller.",
+    "samples": [
+      {
+        "input": "arr = [1, 2, 8, 10, 11, 12, 19], x = 5",
+        "output": "2"
+      },
+      {
+        "input": "arr = [1, 2, 8, 10, 11, 12, 19], x = 20",
+        "output": "-1"
+      },
+      {
+        "input": "arr = [1, 1, 2, 8, 10, 11, 12, 19], x = 0",
+        "output": "0"
+      },
+      {
+        "input": "arr = [1, 1, 2, 8, 10, 11, 12, 19], x = 2",
+        "output": "2"
+      }
+    ],
+    "additional": [
+      {
+        "input": "[], x = 1",
+        "output": "-1"
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "day": 53,
+    "path": "Day53/Question_103.c",
+    "title": "Find the leftmost index whose excluded left and right sums match, using a linear scan. An empty side sums to zero. Print -1 if none exists.",
+    "samples": [
+      {
+        "input": "nums = [1,7,3,6,5,6]",
+        "output": "3"
+      },
+      {
+        "input": "nums = [1,2,3]",
+        "output": "-1"
+      },
+      {
+        "input": "nums = [2,1,-1]",
+        "output": "0"
+      }
+    ],
+    "additional": [
+      {
+        "input": "[0,0,0]",
+        "output": "0"
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "day": 54,
+    "path": "Day54/Question_104.c",
+    "title": "For positive n, find the integer x making the inclusive sums from 1 to x and x to n equal. Print -1 when the triangular total is not a perfect square.",
+    "samples": [
+      {
+        "input": "n = 8",
+        "output": "6"
+      },
+      {
+        "input": "n = 1",
+        "output": "1"
+      },
+      {
+        "input": "n = 4",
+        "output": "-1"
+      }
+    ],
+    "additional": [
+      {
+        "input": "n = 49",
+        "output": "35"
+      },
+      {
+        "input": "n = 2147483647",
+        "output": "-1"
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "day": 55,
+    "path": "Day55/Question_105.c",
+    "title": "Find a strict majority in linear time. Verify the candidate occurs more than half the time, otherwise print -1.",
+    "samples": [
+      {
+        "input": "nums = [3,2,3]",
+        "output": "3"
+      },
+      {
+        "input": "nums = [2,2,1,1,1,2,2]",
+        "output": "2"
+      },
+      {
+        "input": "nums = [2,2,1,1,1,2,2,3]",
+        "output": "-1"
+      }
+    ],
+    "additional": [
+      {
+        "input": "[2,2,3,3]",
+        "output": "-1"
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "day": 56,
+    "path": "Day56/Question_106.c",
+    "title": "For every position, use nested loops to find the nearest strictly greater value to its right. Separate answers with commas and print -1 for missing neighbors.",
+    "samples": [
+      {
+        "input": "arr = [1, 3, 2, 4]",
+        "output": "3, 4, 4, -1"
+      },
+      {
+        "input": "arr = [6, 8, 0, 1, 3]",
+        "output": "8, -1, 1, 3, -1"
+      },
+      {
+        "input": "arr = [1, 2, 3, 5]",
+        "output": "2, 3, 5, -1"
+      },
+      {
+        "input": "arr = [5, 4, 3, 1]",
+        "output": "-1, -1, -1, -1"
+      }
+    ],
+    "additional": [
+      {
+        "input": "[2,2]",
+        "output": "-1, -1"
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "day": 57,
+    "path": "Day57/Question_107.c",
+    "title": "For every position, use nested loops to find the nearest strictly greater value to its left. Separate answers with commas and print -1 for missing neighbors.",
+    "samples": [
+      {
+        "input": "arr = [1, 3, 2, 4]",
+        "output": "-1, -1, 3, -1"
+      },
+      {
+        "input": "arr = [6, 8, 0, 1, 3]",
+        "output": "-1, -1, 8, 8, 8"
+      },
+      {
+        "input": "arr = [1, 2, 3, 5]",
+        "output": "-1, -1, -1, -1"
+      },
+      {
+        "input": "arr = [5, 4, 3, 1]",
+        "output": "-1, 5, 4, 3"
+      }
+    ],
+    "additional": [
+      {
+        "input": "[2,2]",
+        "output": "-1, -1"
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "day": 58,
+    "path": "Day58/Question_108.c",
+    "title": "For each index multiply all other elements, without division, in linear time. The source guarantees 32-bit prefix and suffix products.",
+    "samples": [
+      {
+        "input": "nums = [1,2,3,4]",
+        "output": "[24,12,8,6]"
+      },
+      {
+        "input": "nums = [-1,1,0,-3,3]",
+        "output": "[0,0,9,0,0]"
+      }
+    ],
+    "additional": [
+      {
+        "input": "[0,4,0]",
+        "output": "[0,0,0]"
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "day": 59,
+    "path": "Day59/Question_109.c",
+    "title": "Return the greatest sum over contiguous windows of exactly k elements.",
+    "samples": [
+      {
+        "input": "arr[100, 200, 300, 400] = , k = 2",
+        "output": "700"
+      },
+      {
+        "input": "arr[1, 4, 2, 10, 23, 3, 1, 0, 20] = , k = 4",
+        "output": "39"
+      },
+      {
+        "input": "arr[100, 200, 300, 400] = , k = 1",
+        "output": "400"
+      }
+    ],
+    "additional": [
+      {
+        "input": "[-4,-2,-3], k = 2",
+        "output": "-5"
+      },
+      {
+        "input": "[], k = 0",
+        "output": "",
+        "exit": 1
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "day": 60,
+    "path": "Day60/Question_110.c",
+    "title": "For each length-k window, print its largest element in window order.",
+    "samples": [
+      {
+        "input": "arr[1, 2, 3, 1, 4, 5, 2, 3, 6] = , k = 3",
+        "output": "3 3 4 5 5 5 6"
+      },
+      {
+        "input": "arr[5, 1, 3, 4, 2] = , k = 1",
+        "output": "5 1 3 4 2"
+      }
+    ],
+    "additional": [
+      {
+        "input": "[-3,-2], k = 2",
+        "output": "-2"
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "day": 61,
+    "path": "Day61/Question_111.c",
+    "title": "Report the first negative element in each length-k window. Use zero for a window with no negative element.",
+    "samples": [
+      {
+        "input": "arr[] = [-8, 2, 3, -6, 10], k = 2",
+        "output": "-8 0 -6 -6"
+      },
+      {
+        "input": "arr[] = [12, -1, -7, 8, -15, 30, 16, 28], k = 3",
+        "output": "-1 -1 -7 -15 -15 0"
+      },
+      {
+        "input": "arr[] = [12, 1, 3, 5], k = 3",
+        "output": "0 0"
+      }
+    ],
+    "additional": [
+      {
+        "input": "[-1,0,-2], k = 1",
+        "output": "-1 0 -2"
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "day": 62,
+    "path": "Day62/Question_112.c",
+    "title": "Apply Kadane's algorithm to find the largest nonempty contiguous-subarray sum, including for all-negative input.",
+    "samples": [
+      {
+        "input": "arr[] = [2, 3, -8, 7, -1, 2, 3]",
+        "output": "11"
+      },
+      {
+        "input": "arr[] = [-2, -4]",
+        "output": "-2"
+      },
+      {
+        "input": "arr[] = [5, 4, 1, 7, 8]",
+        "output": "25"
+      }
+    ],
+    "additional": [
+      {
+        "input": "[-99]",
+        "output": "-99"
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "day": 63,
+    "path": "Day63/Question_113.c",
+    "title": "Find the kth element in ascending order, counting duplicate entries separately.",
+    "samples": [
+      {
+        "input": "arr[] = [10, 5, 4, 3, 48, 6, 2, 33, 53, 10], k = 4",
+        "output": "5"
+      },
+      {
+        "input": "arr[] = [7, 10, 4, 3, 20, 15], k = 3",
+        "output": "7"
+      }
+    ],
+    "additional": [
+      {
+        "input": "[2,1,1], k = 2",
+        "output": "1"
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "day": 64,
+    "path": "Day64/Question_114.c",
+    "title": "Find the length of the longest contiguous run of distinct characters in a quoted string.",
+    "samples": [
+      {
+        "input": "s = \"abcabcbb\"",
+        "output": "3"
+      },
+      {
+        "input": "s = \"bbbbb\"",
+        "output": "1"
+      },
+      {
+        "input": "s = \"pwwkew\"",
+        "output": "3"
+      }
+    ],
+    "additional": [
+      {
+        "input": "s = \"\"",
+        "output": "0"
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "day": 65,
+    "path": "Day65/Question_115.c",
+    "title": "Compare the letter counts in two quoted lowercase words and report whether they are anagrams.",
+    "samples": [
+      {
+        "input": "s = \"anagram\", t = \"nagaram\"",
+        "output": "Anagram"
+      },
+      {
+        "input": "s = \"rat\", t = \"car\"",
+        "output": "Not Anagram"
+      }
+    ],
+    "additional": [
+      {
+        "input": "s = \"\", t = \"\"",
+        "output": "Anagram"
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "day": 66,
+    "path": "Day66/Question_116.c",
+    "title": "Find two distinct indices in the positive integer array whose values sum to the target. Print their indices, or -1 -1 if no pair works.",
+    "samples": [
+      {
+        "input": "nums = [2,7,11,15], target = 9",
+        "output": "0 1"
+      },
+      {
+        "input": "nums = [3,2,4], target = 6",
+        "output": "1 2"
+      },
+      {
+        "input": "nums = [3,3], target = 6",
+        "output": "0 1"
+      }
+    ],
+    "additional": [
+      {
+        "input": "[3], target = 6",
+        "output": "-1 -1"
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "day": 67,
+    "path": "Day67/Question_117.c",
+    "title": "Merge two sorted lists of integers into a single sorted output, retaining duplicates.",
+    "samples": [
+      {
+        "input": "nums1 = [2,7,11,15] nums2 = [4,8,10]",
+        "output": "2 4 7 8 10 11 15"
+      },
+      {
+        "input": "nums1 = [1,2,7] nums2 = [9,10,17]",
+        "output": "1 2 7 9 10 17"
+      },
+      {
+        "input": "nums1 = [-10,-2,7] nums2 = [-3, -1, 7]",
+        "output": "-10 -3 -2 -1 7 7"
+      }
+    ],
+    "additional": [
+      {
+        "input": "nums1 = [] nums2 = [-1]",
+        "output": "-1"
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "day": 68,
+    "path": "Day68/Question_118.c",
+    "title": "An array of size n contains distinct values from 0 through n with one missing. Identify the missing value.",
+    "samples": [
+      {
+        "input": "nums1 = [0,3,2,4]",
+        "output": "1"
+      },
+      {
+        "input": "nums1 = [1,2,3]",
+        "output": "0"
+      },
+      {
+        "input": "nums1 = [0,4,3,1,5]",
+        "output": "2"
+      }
+    ],
+    "additional": [
+      {
+        "input": "nums1 = []",
+        "output": "0"
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "day": 69,
+    "path": "Day69/Question_119.c",
+    "title": "Identify the single repeated integer during one scan of the values.",
+    "samples": [
+      {
+        "input": "nums1 = [1,3,3,4]",
+        "output": "3"
+      },
+      {
+        "input": "nums1 = [1,2,2]",
+        "output": "2"
+      },
+      {
+        "input": "nums1 = [0,4,1,1,5]",
+        "output": "1"
+      }
+    ],
+    "additional": [
+      {
+        "input": "[-2,0,-2]",
+        "output": "-2"
+      },
+      {
+        "input": "nums1 = [0,16384,0]",
+        "output": "0"
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "day": 70,
+    "path": "Day70/Question_120.c",
+    "title": "Capitalize each word's initial and lowercase its remaining letters, following the examples. Preserve punctuation.",
+    "samples": [
+      {
+        "input": "str = I am trying to build logic.",
+        "output": "I Am Trying To Build Logic"
+      },
+      {
+        "input": "str = The classes are supposed to start early.",
+        "output": "The Classes Are Supposed To Start Early."
+      },
+      {
+        "input": "str = We are going to look at 26 different test cases.",
+        "output": "We Are Going To Look At 26 Different Test Cases."
+      }
+    ],
+    "additional": [
+      {
+        "input": "str = MIXED  cASE!",
+        "output": "Mixed  Case!"
+      },
+      {
+        "input": "one. two!",
+        "output": "One. Two!"
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "day": 71,
+    "path": "Day71/Question_121.c",
+    "title": "Read a name and age. Create info.txt with fprintf, close it, and confirm that the data was saved.",
+    "samples": [
+      {
+        "input": "Rahul\n23\n",
+        "output": "File created successfully! Data written to info.txt",
+        "outputs": {
+          "info.txt": "Name: Rahul\nAge: 23\n"
+        },
+        "source_input": "Name: Rahul, Age: 23",
+        "source_output": "File created successfully! Data written to info.txt"
+      }
+    ],
+    "additional": [
+      {
+        "input": "Ann Lee\n0\n",
+        "output": "File created successfully! Data written to info.txt",
+        "outputs": {
+          "info.txt": "Name: Ann Lee\nAge: 0\n"
+        }
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "day": 72,
+    "path": "Day72/Question_122.c",
+    "title": "Open an existing text file and use fgets to display every line through end of file. A blank filename selects info.txt.",
+    "samples": [
+      {
+        "input": "info.txt\n",
+        "output": "Name: Rahul\nAge: 23",
+        "files": {
+          "info.txt": "Name: Rahul\nAge: 23"
+        },
+        "source_input": "File: info.txt (Content: Name: Rahul\\nAge: 23)",
+        "source_output": "Name: Rahul\nAge: 23"
+      }
+    ],
+    "additional": [
+      {
+        "input": "\n",
+        "output": "",
+        "files": {
+          "info.txt": ""
+        }
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "day": 73,
+    "path": "Day73/Question_123.c",
+    "title": "Count characters, whitespace-delimited words and logical lines in a named text file. Include a final line that has no newline.",
+    "samples": [
+      {
+        "input": "sample.txt\n",
+        "output": "Characters: 31\nWords: 5\nLines: 2",
+        "files": {
+          "sample.txt": "Hello world\nThis is C programming"
+        },
+        "source_input": "File: sample.txt (Content: Hello world\\nThis is C programming)",
+        "source_output": "Characters: 31\nWords: 5\nLines: 2"
+      }
+    ],
+    "additional": [
+      {
+        "input": "empty.txt\n",
+        "output": "Characters: 0\nWords: 0\nLines: 0",
+        "files": {
+          "empty.txt": ""
+        }
+      },
+      {
+        "input": "sample.txt\n",
+        "output": "Characters: 33\nWords: 6\nLines: 2",
+        "files": {
+          "sample.txt": "Hello world\nThis is C programming"
+        }
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "day": 74,
+    "path": "Day74/Question_124.c",
+    "title": "Read source and destination filenames on separate lines. Copy the source byte by byte with fgetc and fputc.",
+    "samples": [
+      {
+        "input": "source.txt\ndestination.txt\n",
+        "output": "File copied successfully to destination.txt",
+        "files": {
+          "source.txt": "Learning C File Handling"
+        },
+        "outputs": {
+          "destination.txt": "Learning C File Handling"
+        },
+        "source_input": "Source File: source.txt (Content: Learning C File Handling)",
+        "source_output": "File copied successfully to destination.txt"
+      }
+    ],
+    "additional": [
+      {
+        "input": "a.txt\nb.txt\n",
+        "output": "File copied successfully to b.txt",
+        "files": {
+          "a.txt": "\na\n\n"
+        },
+        "outputs": {
+          "b.txt": "\na\n\n"
+        }
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "day": 75,
+    "path": "Day75/Question_125.c",
+    "title": "Append the supplied text on a new line in the named file. Preserve existing contents and avoid inserting an extra blank line.",
+    "samples": [
+      {
+        "input": "data.txt\nThis is appended text.\n",
+        "output": "File updated successfully with appended text.",
+        "files": {
+          "data.txt": "Hello world"
+        },
+        "outputs": {
+          "data.txt": "Hello world\nThis is appended text.\n"
+        },
+        "source_input": "Existing File: data.txt (Content before execution: Hello world)\nUser Input: This is appended text.",
+        "source_output": "File updated successfully with appended text."
+      }
+    ],
+    "additional": [
+      {
+        "input": "a.txt\nnext\n",
+        "output": "File updated successfully with appended text.",
+        "files": {
+          "a.txt": "old\n"
+        },
+        "outputs": {
+          "a.txt": "old\nnext\n"
+        }
+      },
+      {
+        "input": "a.txt\nfirst\n",
+        "output": "File updated successfully with appended text.",
+        "files": {
+          "a.txt": ""
+        },
+        "outputs": {
+          "a.txt": "first\n"
+        }
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "day": 76,
+    "path": "Day76/Question_126.c",
+    "title": "Try opening the requested filename. Report a missing file, or acknowledge a successful open and display its lines.",
+    "samples": [
+      {
+        "input": "sample.txt\n",
+        "output": "File opened successfully.\nFixture content.",
+        "files": {
+          "sample.txt": "Fixture content.\n"
+        },
+        "fixture_note": "Source asks to display an existing file and leaves its contents unspecified. Concrete fixture supplied.",
+        "source_input": "Filename: sample.txt (File Exists: Yes)",
+        "source_output": "File opened successfully.\n(Displays file content)"
+      },
+      {
+        "input": "nofile.txt\n",
+        "output": "Error: File does not exist!",
+        "source_input": "Filename: nofile.txt (File Exists: No)",
+        "source_output": "Error: File does not exist!"
+      }
+    ],
+    "additional": [
+      {
+        "input": "empty.txt\n",
+        "output": "File opened successfully.",
+        "files": {
+          "empty.txt": ""
+        }
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "day": 77,
+    "path": "Day77/Question_127.c",
+    "title": "Read input.txt, capitalize lowercase letters, and store the transformed text in output.txt.",
+    "samples": [
+      {
+        "input": "",
+        "output": "",
+        "files": {
+          "input.txt": "Hello World\nC programming"
+        },
+        "outputs": {
+          "output.txt": "HELLO WORLD\nC PROGRAMMING"
+        },
+        "source_input": "Input File (input.txt): Hello World\\nC programming",
+        "source_output": "Output File (output.txt): HELLO WORLD\\nC PROGRAMMING"
+      }
+    ],
+    "additional": [
+      {
+        "input": "",
+        "output": "",
+        "files": {
+          "input.txt": "123!z\n"
+        },
+        "outputs": {
+          "output.txt": "123!Z\n"
+        }
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "day": 78,
+    "path": "Day78/Question_128.c",
+    "title": "Count vowels and other English letters in a named file. Skip all nonletters.",
+    "samples": [
+      {
+        "input": "text.txt\n",
+        "output": "Vowels: 8\nConsonants: 10",
+        "files": {
+          "text.txt": "Welcome to C language"
+        },
+        "source_input": "File: text.txt (Content: Welcome to C language)",
+        "source_output": "Vowels: 8\nConsonants: 10"
+      }
+    ],
+    "additional": [
+      {
+        "input": "x.txt\n",
+        "output": "Vowels: 2\nConsonants: 1",
+        "files": {
+          "x.txt": "aE9-Z!"
+        }
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "day": 79,
+    "path": "Day79/Question_129.c",
+    "title": "Read space-separated integers from numbers.txt and report their sum and two-decimal average.",
+    "samples": [
+      {
+        "input": "",
+        "output": "Sum = 150\nAverage = 30.00",
+        "files": {
+          "numbers.txt": "10 20 30 40 50"
+        },
+        "source_input": "File: numbers.txt (Content: 10 20 30 40 50)",
+        "source_output": "Sum = 150\nAverage = 30.00"
+      }
+    ],
+    "additional": [
+      {
+        "input": "",
+        "output": "Sum = 0\nAverage = undefined",
+        "files": {
+          "numbers.txt": ""
+        }
+      },
+      {
+        "input": "",
+        "output": "Sum = 0\nAverage = 0.00",
+        "files": {
+          "numbers.txt": "-10 10"
+        }
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "day": 80,
+    "path": "Day80/Question_130.c",
+    "title": "Write counted student records to students.txt with fprintf, then read them back with fscanf and print each name, roll number and mark.",
+    "samples": [
+      {
+        "input": "2\nAsha 101 85\nRavi 102 92\n",
+        "output": "Name: Asha | Roll: 101 | Marks: 85\nName: Ravi | Roll: 102 | Marks: 92",
+        "outputs": {
+          "students.txt": "Asha 101 85\nRavi 102 92\n"
+        },
+        "source_input": "Student 1 → Name: Asha, Roll: 101, Marks: 85; Student 2 → Name: Ravi, Roll: 102, Marks: 92",
+        "source_output": "Name: Asha | Roll: 101 | Marks: 85\nName: Ravi | Roll: 102 | Marks: 92"
+      }
+    ],
+    "additional": [
+      {
+        "input": "0\n",
+        "output": "",
+        "outputs": {
+          "students.txt": ""
+        }
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "day": 81,
+    "path": "Day81/Question_131.c",
+    "title": "Enumerate the days from Sunday and print the integer assigned to each enumerator.",
+    "samples": [
+      {
+        "input": "",
+        "output": "SUNDAY = 0\nMONDAY = 1\nTUESDAY = 2\nWEDNESDAY = 3\nTHURSDAY = 4\nFRIDAY = 5\nSATURDAY = 6",
+        "source_input": "No input",
+        "source_output": "SUNDAY = 0\nMONDAY = 1\nTUESDAY = 2\nWEDNESDAY = 3\nTHURSDAY = 4\nFRIDAY = 5\nSATURDAY = 6"
+      }
+    ],
+    "additional": [
+      {
+        "input": "ignored",
+        "output": "SUNDAY = 0\nMONDAY = 1\nTUESDAY = 2\nWEDNESDAY = 3\nTHURSDAY = 4\nFRIDAY = 5\nSATURDAY = 6"
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "day": 82,
+    "path": "Day82/Question_132.c",
+    "title": "Map each traffic-light enumerator to the corresponding driver instruction.",
+    "samples": [
+      {
+        "input": "GREEN",
+        "output": "Go"
+      }
+    ],
+    "additional": [
+      {
+        "input": "YELLOW",
+        "output": "Wait"
+      },
+      {
+        "input": "RED",
+        "output": "Stop"
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "day": 83,
+    "path": "Day83/Question_133.c",
+    "title": "Map a month abbreviation to a month enum and print its length, allowing either length for February.",
+    "samples": [
+      {
+        "input": "FEB",
+        "output": "28 or 29 days"
+      }
+    ],
+    "additional": [
+      {
+        "input": "APR",
+        "output": "30 days"
+      },
+      {
+        "input": "DEC",
+        "output": "31 days"
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "day": 84,
+    "path": "Day84/Question_134.c",
+    "title": "Represent success, failure and timeout as an enumeration and display the selected outcome.",
+    "samples": [
+      {
+        "input": "FAILURE",
+        "output": "Operation failed"
+      }
+    ],
+    "additional": [
+      {
+        "input": "TIMEOUT",
+        "output": "Operation timed out"
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "day": 85,
+    "path": "Day85/Question_135.c",
+    "title": "Start an enum at 10 and display the automatically incremented values of its next two members.",
+    "samples": [
+      {
+        "input": "",
+        "output": "A=10\nB=11\nC=12",
+        "source_input": "No input",
+        "source_output": "A=10\nB=11\nC=12"
+      }
+    ],
+    "additional": [
+      {
+        "input": "ignored",
+        "output": "A=10\nB=11\nC=12"
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "day": 86,
+    "path": "Day86/Question_136.c",
+    "title": "Parse an arithmetic menu choice as an enum and use a switch to apply it to two operands.",
+    "samples": [
+      {
+        "input": "ADD 10 20",
+        "output": "30"
+      }
+    ],
+    "additional": [
+      {
+        "input": "SUBTRACT 5 7",
+        "output": "-2"
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "day": 87,
+    "path": "Day87/Question_137.c",
+    "title": "Select a welcome message using an administrator, user or guest role enum.",
+    "samples": [
+      {
+        "input": "GUEST",
+        "output": "Welcome Guest!"
+      }
+    ],
+    "additional": [
+      {
+        "input": "ADMIN",
+        "output": "Welcome Admin!"
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "day": 88,
+    "path": "Day88/Question_138.c",
+    "title": "Loop over an enum and print every traffic light's name and ordinal.",
+    "samples": [
+      {
+        "input": "",
+        "output": "RED=0\nYELLOW=1\nGREEN=2",
+        "source_input": "No input",
+        "source_output": "RED=0\nYELLOW=1\nGREEN=2"
+      }
+    ],
+    "additional": [
+      {
+        "input": "ignored",
+        "output": "RED=0\nYELLOW=1\nGREEN=2"
+      }
+    ]
+  },
+  {
+    "id": 139,
+    "day": 89,
+    "path": "Day89/Question_139.c",
+    "title": "Display the integer values of three explicitly numbered status enumerators.",
+    "samples": [
+      {
+        "input": "",
+        "output": "SUCCESS=0, FAILURE=1, TIMEOUT=2",
+        "source_input": "No input",
+        "source_output": "SUCCESS=0, FAILURE=1, TIMEOUT=2"
+      }
+    ],
+    "additional": [
+      {
+        "input": "ignored",
+        "output": "SUCCESS=0, FAILURE=1, TIMEOUT=2"
+      }
+    ]
+  },
+  {
+    "id": 140,
+    "day": 90,
+    "path": "Day90/Question_140.c",
+    "title": "Store a gender enum in a person structure and display the selected member's label.",
+    "samples": [
+      {
+        "input": "Gender=MALE",
+        "output": "Male"
+      }
+    ],
+    "additional": [
+      {
+        "input": "Gender=FEMALE",
+        "output": "Female"
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "day": 91,
+    "path": "Day91/Question_141.c",
+    "title": "Read and display a student's name, roll number and marks using fields of a Student structure.",
+    "samples": [
+      {
+        "input": "Asha\n101 90\n",
+        "output": "Name: Asha | Roll: 101 | Marks: 90",
+        "source_input": "Name: Asha\nRoll: 101\nMarks: 90",
+        "source_output": "Name: Asha | Roll: 101 | Marks: 90"
+      }
+    ],
+    "additional": [
+      {
+        "input": "Ann Lee\n9 0",
+        "output": "Name: Ann Lee | Roll: 9 | Marks: 0"
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "day": 92,
+    "path": "Day92/Question_142.c",
+    "title": "Store five student records in an array of structures and print a table in the same order.",
+    "samples": [
+      {
+        "input": "Details of 5 students (Name, Roll, Marks)",
+        "output": "Tabular list of all 5 students with their details",
+        "fixture_note": "The original gives only a description, with no five records or expected table. Literal sample attempted; independent concrete table tested separately."
+      }
+    ],
+    "additional": [
+      {
+        "input": "A 1 0\nB 2 100\nC 3 70\nD 4 70\nE 5 60",
+        "output": "Name\tRoll\tMarks\nA\t1\t0\nB\t2\t100\nC\t3\t70\nD\t4\t70\nE\t5\t60"
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "day": 93,
+    "path": "Day93/Question_143.c",
+    "title": "Read a counted group of student records and display the highest scorer, retaining the first student in a tie.",
+    "samples": [
+      {
+        "input": "3\nRavi 101 95\nSita 102 85\nAman 103 88\n",
+        "output": "Topper: Ravi (Marks: 95)",
+        "source_input": "3 students: Ravi 101 95, Sita 102 85, Aman 103 88",
+        "source_output": "Topper: Ravi (Marks: 95)"
+      }
+    ],
+    "additional": [
+      {
+        "input": "2 A 1 99 B 2 99",
+        "output": "Topper: A (Marks: 99)"
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "day": 94,
+    "path": "Day94/Question_144.c",
+    "title": "Pass one student structure by value to a display function that prints its members.",
+    "samples": [
+      {
+        "input": "Neha 104 92\n",
+        "output": "Name: Neha | Roll: 104 | Marks: 92",
+        "source_input": "Student: Neha 104 92",
+        "source_output": "Name: Neha | Roll: 104 | Marks: 92"
+      }
+    ],
+    "additional": [
+      {
+        "input": "A 1 88.5",
+        "output": "Name: A | Roll: 1 | Marks: 88.5"
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "day": 95,
+    "path": "Day95/Question_145.c",
+    "title": "Return the highest-scoring student's complete record from a function. Retain the first equal maximum.",
+    "samples": [
+      {
+        "input": "3\nRiya 101 89\nKaran 102 96\nMeena 103 92\n",
+        "output": "Top Student: Karan | Roll: 102 | Marks: 96",
+        "source_input": "3 students: Riya 101 89, Karan 102 96, Meena 103 92",
+        "source_output": "Top Student: Karan | Roll: 102 | Marks: 96"
+      }
+    ],
+    "additional": [
+      {
+        "input": "1 Jo 5 0",
+        "output": "Top Student: Jo | Roll: 5 | Marks: 0"
+      },
+      {
+        "input": "2 Sam 3 80 Lee 4 80",
+        "output": "Top Student: Sam | Roll: 3 | Marks: 80"
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "day": 96,
+    "path": "Day96/Question_146.c",
+    "title": "Use a Date inside an Employee structure to store and print the employee's name, ID and joining date.",
+    "samples": [
+      {
+        "input": "Raj\n11 12 05 2020\n",
+        "output": "Name: Raj | ID: 11 | Joining Date: 12/05/2020",
+        "source_input": "Employee: Raj | ID: 11 | Joining Date: 12 05 2020",
+        "source_output": "Name: Raj | ID: 11 | Joining Date: 12/05/2020"
+      }
+    ],
+    "additional": [
+      {
+        "input": "A B\n2 1 1 2001",
+        "output": "Name: A B | ID: 2 | Joining Date: 01/01/2001"
+      }
+    ]
+  }
+]
